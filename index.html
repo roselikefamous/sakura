@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Premium All-You-Can-Eat Sushi & Grill im Sakura Essen-Kettwig. Modernes Ambiente, frische Zutaten. Jetzt online Tisch reservieren!" />
+    <meta property="og:title" content="Sakura Sushi & Grill - Essen-Kettwig" />
+    <meta property="og:description" content="Premium All-You-Can-Eat Sushi & Grill im Sakura Essen-Kettwig. Modernes Ambiente, frische Zutaten. Jetzt online Tisch reservieren!" />
+    <meta property="og:type" content="website" />
+    <title>Sakura Sushi & Grill - Modern Dining Experience</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flatpickr/dist/flatpickr.min.css">
+    <link rel="stylesheet" href="./style.css">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🌸</text></svg>">
+    
+    <!-- Schema.org Restaurant Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Restaurant",
+      "name": "Sakura Sushi & Grill",
+      "image": "https://sakura-essen.de/assets/hero_sushi_1778437505042.png",
+      "@id": "https://sakura-essen.de",
+      "url": "https://sakura-essen.de",
+      "telephone": "+49205482200",
+      "priceRange": "$$",
+      "menu": "https://sakura-essen.de/assets/Karte.pdf",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Mendener Straße 117",
+        "addressLocality": "Essen-Kettwig",
+        "postalCode": "45219",
+        "addressCountry": "DE"
+      },
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Monday", "Wednesday", "Thursday"],
+          "opens": "17:00",
+          "closes": "23:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Friday", "Saturday"],
+          "opens": "12:00",
+          "closes": "15:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Friday", "Saturday"],
+          "opens": "17:00",
+          "closes": "23:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Sunday"],
+          "opens": "12:00",
+          "closes": "23:00"
+        }
+      ]
+    }
+    </script>
+  </head>
+  <body>
+    <header class="navbar">
+      <div class="logo">
+        <a href="#home">
+          <img src="/assets/logo.jpg" alt="Sakura Sushi & Grill" />
+        </a>
+      </div>
+      <div class="hamburger" id="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+      <nav class="nav-links" id="nav-links">
+        <a href="#home" class="active">Startseite</a>
+        <a href="#restaurant">Restaurant</a>
+        <a href="#konzept">Ablauf & Preise</a>
+        <a href="#gerichte">Gerichte</a>
+        <a href="/assets/Karte.pdf" download="Sakura_Speisekarte.pdf">Speisekarte</a>
+        <a href="#kontakt">Kontakt</a>
+        <a href="#reservation" class="btn-primary">Tisch reservieren</a>
+      </nav>
+    </header>
+
+    <main>
+      <section id="home" class="hero" style="background-image: linear-gradient(rgba(17, 17, 17, 0.7), rgba(17, 17, 17, 0.9)), url('/assets/hero_sushi_1778437505042.png')">
+        <div class="hero-content">
+          <h3 class="accent-text">Modern Dining Experience</h3>
+          <p>Mehr als nur Essen - eine Auszeit für die Seele. Bestellen Sie Entspannung per Knopfdruck.</p>
+          <a href="#reservation" class="btn-large">Jetzt reservieren</a>
+        </div>
+      </section>
+
+      <section id="restaurant" class="restaurant-info">
+        <div class="section-header">
+          <h2>Unser Restaurant</h2>
+          <p>Ein Ort zum Wohlfühlen und Genießen</p>
+        </div>
+        
+        <div class="info-container">
+          <!-- Eckdaten / Key Facts -->
+          <div class="stats-grid">
+            <div class="stat-card">
+              <h3>120</h3>
+              <p>Sitzplätze</p>
+            </div>
+            <div class="stat-card">
+              <h3>2015</h3>
+              <p>Gegründet</p>
+            </div>
+            <div class="stat-card">
+              <h3>8</h3>
+              <p>Sushi-Meister</p>
+            </div>
+            <div class="stat-card">
+              <h3>100%</h3>
+              <p>Frische Zutaten</p>
+            </div>
+          </div>
+
+          <!-- Öffnungszeiten -->
+          <div class="opening-hours-box">
+            <h3>Öffnungszeiten</h3>
+            <div class="hours-grid">
+              <div class="hours-item">
+                <span>Mo. - Do.</span>
+                <strong>17:00 - 23:00 Uhr</strong>
+              </div>
+              <div class="hours-item closed">
+                <span>Dienstag</span>
+                <strong>Ruhetag</strong>
+              </div>
+              <div class="hours-item">
+                <span>Fr. & Sa.</span>
+                <strong>12:00 - 15:00 Uhr<br>17:00 - 23:00 Uhr</strong>
+              </div>
+              <div class="hours-item">
+                <span>Sonn- und Feiertage</span>
+                <strong>12:00 - 23:00 Uhr</strong>
+              </div>
+            </div>
+          </div>
+
+          <!-- Restaurant Gallery -->
+          <div class="restaurant-gallery">
+            <img src="/assets/restaurant_interior_1_1778439283821.png" alt="Restaurant Innenraum" class="img-large" loading="lazy">
+            <img src="/assets/restaurant_interior_2_1778439299173.png" alt="Sushi Bar" class="img-small" loading="lazy">
+            <img src="/assets/restaurant_interior_3_1778439312867.png" alt="Sitzbereich" class="img-small" loading="lazy">
+          </div>
+        </div>
+      </section>
+
+      <section id="konzept" class="concept-section">
+        <div class="section-header">
+          <h2>Preise & Ablauf</h2>
+          <p>Unser Premium All-You-Can-Eat Konzept</p>
+        </div>
+        
+        <div class="concept-container">
+          <div class="price-box">
+            <h3>Unsere Preise</h3>
+            <div class="price-item">
+              <div class="price-label">
+                <span>Erwachsene</span>
+                <small>Ab 14 Jahre</small>
+              </div>
+              <strong>31,90 €*</strong>
+            </div>
+            <div class="price-item">
+              <div class="price-label">
+                <span>Kinder</span>
+                <small>bis einschl. 13 Jahre</small>
+              </div>
+              <strong>1,50 € / Jahr*</strong>
+            </div>
+            <p class="price-note">*Bitte beachten Sie: Falls keine Getränke bestellt werden, berechnen wir einen Aufpreis von 2,00 €.</p>
+            
+            <div class="sustainability-note">
+              <strong>🍃 Aus Liebe zur Umwelt</strong>
+              Wir legen großen Wert auf einen bewussten Umgang mit unseren frischen Lebensmitteln. Bitte bestellen Sie daher nur so viel, wie Sie verzehren können.<br><br>
+              Für übrig gebliebene Reste (als Folge von Überbestellung) berechnen wir der Umwelt zuliebe:<br>
+              • <strong>1,00 €</strong> pro Stück für Sushi & Salate<br>
+              • <strong>2,00 €</strong> pro warmes Gericht
+            </div>
+          </div>
+
+          <div class="steps-container">
+            <h3>Und so funktioniert's:</h3>
+            <div class="step-list">
+              <div class="step-item">
+                <div class="step-number">1</div>
+                <div class="step-text">
+                  <h4>Ankommen & Bestellen</h4>
+                  <p>Nehmen Sie Platz und bestellen Sie Ihre Getränke ganz entspannt bei unserem Servicepersonal.</p>
+                </div>
+              </div>
+              <div class="step-item">
+                <div class="step-number">2</div>
+                <div class="step-text">
+                  <h4>Auswählen</h4>
+                  <p>Stellen Sie Ihre Auswahl aus unserer vielfältigen Speisekarte zusammen. Sie können pro Bestellrunde bis zu 5 Gerichte pro Person aufgeben. Jedes abgebildete Gericht kann maximal 3-mal bestellt werden.</p>
+                </div>
+              </div>
+              <div class="step-item">
+                <div class="step-number">3</div>
+                <div class="step-text">
+                  <h4>Frisch zubereitet serviert</h4>
+                  <p>Ihre Bestellung wird direkt an die Küche weitergegeben, sofort frisch für Sie zubereitet und an den Tisch gebracht.</p>
+                </div>
+              </div>
+              <div class="step-item">
+                <div class="step-number">4</div>
+                <div class="step-text">
+                  <h4>Genießen</h4>
+                  <p>Nehmen Sie sich Zeit! Sie können unsere kulinarische Vielfalt bis zu 2,5 Stunden lang ausgiebig genießen.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="gerichte" class="specialties">
+        <div class="section-header">
+          <h2>Unsere Spezialitäten</h2>
+          <p>Eine kleine Auswahl für den perfekten Genuss</p>
+        </div>
+        <div class="gallery">
+          <div class="gallery-item">
+            <img src="/assets/sashimi_mix_1778437518777.png" alt="Sashimi Mix" loading="lazy" />
+            <div class="badge badge-popular">Beliebt</div>
+            <div class="item-details">
+              <h4>Sashimi Mix</h4>
+              <p>Frischer Lachs und Thunfisch</p>
+            </div>
+          </div>
+          <div class="gallery-item">
+            <img src="/assets/maki_sushi_1778437530335.png" alt="Maki Sushi" loading="lazy" />
+            <div class="badge badge-vegan">Vegan</div>
+            <div class="item-details">
+              <h4>Maki Rolls</h4>
+              <p>Avocado & Lachs Maki</p>
+            </div>
+          </div>
+          <div class="gallery-item">
+            <!-- Using hero image as placeholder for third image -->
+            <img src="/assets/hero_sushi_1778437505042.png" alt="Nigiri Auswahl" loading="lazy" />
+            <div class="badge badge-fresh">Besonders Frisch</div>
+            <div class="item-details">
+              <h4>Nigiri Auswahl</h4>
+              <p>Feinster Fisch auf Reis</p>
+            </div>
+          </div>
+        </div>
+        <div style="text-align: center; margin-top: 4rem;">
+          <a href="/assets/Karte.pdf" download="Sakura_Speisekarte.pdf" class="btn-large">Vollständige Speisekarte (PDF) herunterladen</a>
+        </div>
+      </section>
+
+      <section id="reviews" class="reviews-section">
+        <div class="section-header">
+          <h2>Was unsere Gäste sagen (Beispiel)</h2>
+          <p>Überzeugen Sie sich selbst</p>
+        </div>
+        <div class="reviews-grid">
+          <div class="review-card">
+            <div class="stars">★★★★★</div>
+            <p>"Das beste Sushi in Essen-Kettwig! Das Premium All-You-Can-Eat Konzept ist fantastisch und die Qualität des Fisches ist herausragend. Sehr empfehlenswert."</p>
+            <span class="reviewer-name">- Markus T. (Beispiel)</span>
+          </div>
+          <div class="review-card">
+            <div class="stars">★★★★★</div>
+            <p>"Wunderschönes Ambiente, sehr nettes Personal und unglaublich leckeres Essen. Besonders das Teppan-Grill Gemüse war ein Highlight!"</p>
+            <span class="reviewer-name">- Sarah L. (Beispiel)</span>
+          </div>
+          <div class="review-card">
+            <div class="stars">★★★★★</div>
+            <p>"Wir kommen immer wieder gerne. Das Bestellen per Tablet oder Service geht schnell und alles wird frisch an den Tisch gebracht. Top!"</p>
+            <span class="reviewer-name">- Familie K. (Beispiel)</span>
+          </div>
+        </div>
+      </section>
+
+      <section id="reservation" class="reservation">
+        <div class="reservation-container">
+          <div class="contact-info">
+            <h2>Kontakt & Anfahrt</h2>
+            <p>Besuchen Sie uns oder reservieren Sie direkt einen Tisch.</p>
+            
+            <div class="contact-details">
+              <div class="detail-item">
+                <strong>📍 Adresse:</strong>
+                <p>Sakura Sushi & Grill<br>Mendener Straße 117<br>45219 Essen-Kettwig</p>
+              </div>
+              <div class="detail-item">
+                <strong>📞 Telefon:</strong>
+                <p>02054 - 82200</p>
+              </div>
+            </div>
+
+            <div class="map-placeholder" id="map-container" style="margin-top: 2rem; position: relative;">
+              <div class="map-consent" id="map-consent">
+                <p>Mit dem Klick auf "Karte laden" stimmen Sie zu, dass Daten an Google übertragen werden.</p>
+                <button type="button" class="btn-primary" id="load-map-btn">Google Maps laden</button>
+              </div>
+              <iframe id="google-map-iframe" data-src="https://maps.google.com/maps?q=Mendener%20Stra%C3%9Fe%20117,%2045219%20Essen-Kettwig&t=&z=15&ie=UTF8&iwloc=&output=embed" width="100%" height="250" style="border:0; border-radius: 12px; box-shadow: 0 10px 20px rgba(0,0,0,0.05); display: none;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+          </div>
+
+          <div id="form-feedback" class="form-message" style="display: none;"></div>
+          <form class="reservation-form" id="resForm" action="https://api.web3forms.com/submit" method="POST">
+            <!-- Web3Forms Configuration -->
+            <input type="hidden" name="access_key" value="22bd15f4-4abb-4c85-8190-c3c0cfd86884">
+            <input type="hidden" name="subject" value="Neue Tischreservierung Sakura">
+            <input type="hidden" name="from_name" value="Sakura Website">
+            
+            <h3>Tisch Reservieren</h3>
+            <div class="form-group">
+              <label for="name">Name</label>
+              <input type="text" id="name" name="Name" required placeholder="Ihr vollständiger Name" />
+            </div>
+            <div class="form-group">
+              <label for="email">E-Mail</label>
+              <input type="email" id="email" name="Email" required placeholder="Ihre E-Mail-Adresse" />
+            </div>
+            <div class="form-group">
+              <label for="phone">Telefonnummer</label>
+              <input type="tel" id="phone" name="Telefon" required placeholder="Ihre Handynummer" />
+            </div>
+            <div class="form-group">
+              <label for="date">Datum</label>
+              <input type="text" id="date" name="Datum" required placeholder="Datum wählen" />
+            </div>
+            <div class="form-group">
+              <label for="time">Uhrzeit</label>
+              <select id="time" name="Uhrzeit" required disabled>
+                <option value="">Bitte zuerst ein Datum wählen</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="guests">Personen</label>
+              <input type="number" id="guests" name="Personen" min="1" max="20" required />
+              <small style="color: var(--text-muted); font-size: 0.85rem;">Bei mehr als 20 Personen rufen Sie uns bitte an (02054 82200), um die Details zu besprechen.</small>
+            </div>
+            <div class="form-group">
+              <label for="message">Besondere Wünsche & Anlass (Optional)</label>
+              <textarea id="message" name="Anlass_und_Wuensche" rows="3" placeholder="Teilen Sie uns gerne Ihren Anlass mit, sowie besondere Wünsche..."></textarea>
+            </div>
+            <button type="submit" class="btn-primary btn-full">Jetzt reservieren</button>
+          </form>
+        </div>
+      </section>
+      <!-- Floating Buttons -->
+      <button id="back-to-top" class="floating-btn" aria-label="Nach oben scrollen">↑</button>
+      <a href="#reservation" id="mobile-reserve-btn" class="mobile-floating-btn">Tisch reservieren</a>
+    </main>
+
+    <footer id="kontakt" class="footer">
+      <div class="footer-content">
+        <div class="footer-section">
+          <h4>Öffnungszeiten</h4>
+          <p>Mo. - Do. : 17:00 - 23:00 Uhr</p>
+          <p class="accent-text">Dienstag Ruhetag</p>
+          <p>Fr. & Sa. : 12:00 - 15:00 Uhr und 17:00-23:00 Uhr</p>
+          <p>Sonn- und Feiertage: 12:00 - 23:00 Uhr</p>
+        </div>
+        <div class="footer-section">
+          <h4>Kontakt</h4>
+          <p>Sakura Sushi & Grill<br>Mendener Straße 117<br>45219 Essen-Kettwig</p>
+          <p class="phone" style="margin-top: 0.5rem;">Telefon: 02054 82200</p>
+          <p>E-Mail: <a href="mailto:Platzhalter@Email.com">Platzhalter@Email.com</a></p>
+          <div class="social-icons">
+            <a href="https://www.facebook.com/Sakura.Essen" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="Facebook">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" viewBox="0 0 24 24"><path d="M22.675 0H1.325C.593 0 0 .593 0 1.325v21.351C0 23.407.593 24 1.325 24H12.82v-9.294H9.692v-3.622h3.128V8.413c0-3.1 1.893-4.788 4.659-4.788 1.325 0 2.463.099 2.795.143v3.24l-1.918.001c-1.504 0-1.795.715-1.795 1.763v2.313h3.587l-.467 3.622h-3.12V24h6.116c.73 0 1.323-.593 1.323-1.325V1.325C24 .593 23.407 0 22.675 0z"/></svg>
+            </a>
+            <a href="#" class="social-icon" aria-label="Instagram">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Sakura | <a href="/impressum.html">Impressum</a> | <a href="/datenschutz.html">Datenschutz</a></p>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/flatpickr"></script>
+    <script src="https://cdn.jsdelivr.net/npm/flatpickr/dist/l10n/de.js"></script>
+    <script type="module" src="/main.js"></script>
+  </body>
+</html>
